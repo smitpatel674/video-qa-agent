@@ -1,0 +1,33 @@
+# Core
+python-dotenv
+flask
+gradio
+
+# Video & Audio Processing
+moviepy
+opencv-python
+pillow
+
+# Speech to Text
+openai-whisper
+torch
+torchaudio
+
+# OCR
+pytesseract
+
+# NLP & RAG
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-huggingface
+langchain-text-splitters
+tiktoken
+
+# Vector Database
+faiss-cpu
+
+# Utilities
+numpy
+tqdm
