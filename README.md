@@ -303,6 +303,8 @@ For issues, questions, or contributions, please check the `DEBUGGING_GUIDE.md` f
 ---
 
 **Made with ❤️ for video content analysis**
-#   v i d e o - q a - a g e n t  
- #   v i d e o - q a - a g e n t  
+#   v i d e o - q a - a g e n t 
+ 
+ #   v i d e o - q a - a g e n t 
+ 
  
